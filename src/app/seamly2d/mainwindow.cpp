@@ -8385,11 +8385,11 @@ void MainWindow::updateWindowTitle()
 
     if (!patternReadOnly && isFileWritable)
     {
-        setWindowTitle(VER_INTERNALNAME_STR + QString(" - ") + GetPatternFileName() + GetMeasurementFileName());
+        setWindowTitle(QString("La Germano Collection - ") + GetPatternFileName() + GetMeasurementFileName());
     }
     else
     {
-        setWindowTitle(VER_INTERNALNAME_STR + QString(" - ") + GetPatternFileName() +
+        setWindowTitle(QString("La Germano Collection - ") + GetPatternFileName() +
                        GetMeasurementFileName() + QString(" - ") + tr("read only"));
     }
     setWindowFilePath(qApp->getFilePath());

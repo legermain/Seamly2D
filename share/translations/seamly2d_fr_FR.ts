@@ -10632,8 +10632,8 @@ Appuyez sur Entrée pour l&apos;ajouter temporairement à la liste.</translation
         <translation>Bienvenue</translation>
     </message>
     <message>
-        <source>Welcome to Seamly2D</source>
-        <translation>Bienvenue dans Seamly2D</translation>
+        <source>Welcome to La Germano Collection</source>
+        <translation>Bienvenue dans La Germano Collection</translation>
     </message>
     <message>
         <source>Units:</source>
