@@ -2968,7 +2968,7 @@ void TMainWindow::UpdateWindowTitle()
 		fileName += QLatin1String(" (") + tr("read only") + QLatin1String(")");
 	}
 
-	setWindowTitle( VER_INTERNALNAME_ME_STR + QString(" - ") + fileName);
+	setWindowTitle( QString("La Germano Mesures - ") + fileName);
 	setWindowFilePath(curFile);
 
 #if defined(Q_OS_MAC)

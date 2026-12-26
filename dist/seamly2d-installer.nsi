@@ -1,4 +1,6 @@
-Name "Seamly2D installer"
+Name "La Germano Collection"
+Icon "${__FILEDIR__}\win\seamly2d.ico"
+UninstallIcon "${__FILEDIR__}\win\seamly2d.ico"
 
 !ifndef SEAMLY_INSTALLER_STAGE
   !define SEAMLY_INSTALLER_STAGE "."
@@ -33,7 +35,7 @@ UninstPage instfiles
 
 Section "Seamly2D"
 
-  StrCpy $R1 " - Seamly2D"
+  StrCpy $R1 "La Germano Collection - "
   Call check_for_window
 
   SectionIn RO
@@ -56,7 +58,7 @@ Section "Seamly2D"
 
   WriteRegStr HKLM SOFTWARE\NSIS_Seamly2D "Install_Dir" "$INSTDIR"
 
-  WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\Seamly2D" "DisplayName" "Seamly2D"
+  WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\Seamly2D" "DisplayName" "La Germano Collection"
   WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\Seamly2D" "UninstallString" '"$INSTDIR\uninstall.exe"'
   WriteRegDWORD HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\Seamly2D" "NoModify" 1
   WriteRegDWORD HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\Seamly2D" "NoRepair" 1
@@ -66,10 +68,17 @@ SectionEnd
 
 Section "Start Menu Shortcuts"
 
-  CreateDirectory "$SMPROGRAMS\Seamly2D"
-  CreateShortcut "$SMPROGRAMS\Seamly2D\Uninstall.lnk" "$INSTDIR\uninstall.exe" "" "$INSTDIR\uninstall.exe" 0
-  CreateShortcut "$SMPROGRAMS\Seamly2D\Seamly2D.lnk" "$INSTDIR\seamly2d.exe" "" "$INSTDIR\seamly2d.exe" 0
-  CreateShortcut "$SMPROGRAMS\Seamly2D\SeamlyMe.lnk" "$INSTDIR\seamlyme.exe" "" "$INSTDIR\seamlyme.exe" 0
+  ; anciens raccourcis
+  Delete "$SMPROGRAMS\Seamly2D\*.lnk"
+  RMDir "$SMPROGRAMS\Seamly2D"
+  Delete "$DESKTOP\Seamly2D.lnk"
+  Delete "$DESKTOP\SeamlyMe.lnk"
+  CreateDirectory "$SMPROGRAMS\La Germano Collection"
+  CreateShortcut "$SMPROGRAMS\La Germano Collection\Uninstall.lnk" "$INSTDIR\uninstall.exe"
+  CreateShortcut "$SMPROGRAMS\La Germano Collection\La Germano Collection.lnk" "$INSTDIR\seamly2d.exe" "" "$INSTDIR\seamly2d.exe" 0
+  CreateShortcut "$SMPROGRAMS\La Germano Collection\La Germano Mesures.lnk" "$INSTDIR\seamlyme.exe" "" "$INSTDIR\seamlyme.exe" 0
+  CreateShortcut "$DESKTOP\La Germano Collection.lnk" "$INSTDIR\seamly2d.exe" "" "$INSTDIR\seamly2d.exe" 0
+  CreateShortcut "$DESKTOP\La Germano Mesures.lnk" "$INSTDIR\seamlyme.exe" "" "$INSTDIR\seamlyme.exe" 0
 
 SectionEnd
 
@@ -81,8 +90,10 @@ Section "Uninstall"
 
   RMDir /r $INSTDIR
 
-  Delete "$SMPROGRAMS\Seamly2D\*.*"
-  RMDir "$SMPROGRAMS\Seamly2D"
+  Delete "$SMPROGRAMS\La Germano Collection\*.lnk"
+  RMDir "$SMPROGRAMS\La Germano Collection"
+  Delete "$DESKTOP\La Germano Collection.lnk"
+  Delete "$DESKTOP\La Germano Mesures.lnk"
 
 SectionEnd
 
@@ -94,7 +105,7 @@ Call  EnhancedFindWindow
 Pop  $0   # will contain the full wcn
 Pop  $1   # will contain the window's handle both will contain "failed", if no matching class name was found
 IsWindow $1 0 not_running
-MessageBox MB_RETRYCANCEL|MB_ICONEXCLAMATION "Please close any running Seamly2D processes" IDRETRY -6 IDABORT +1
+MessageBox MB_RETRYCANCEL|MB_ICONEXCLAMATION "Please close La Germano Collection" IDRETRY -6 IDABORT +1
 Quit
 not_running:
 FunctionEnd
