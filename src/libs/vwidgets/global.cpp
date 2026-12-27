@@ -207,6 +207,12 @@ void scaleRectSize(QGraphicsRectItem *item, qreal scale)
 //---------------------------------------------------------------------------------------------------------------------
 qreal scaleWidth(qreal width, qreal scale)
 {
+    // La Germano : un trait fait au moins 1,6 pixel à l'écran, pour rester bien noir en vue éloignée
+    if (scale > 0 && width * scale < 1.6)
+    {
+        return 1.6 / scale;
+    }
+
     if (scale > 1)
     {
         width = qMax(0.01, width/scale);
