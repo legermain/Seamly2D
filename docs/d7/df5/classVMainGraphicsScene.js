@@ -8,6 +8,7 @@ var classVMainGraphicsScene =
     [ "curvePiecesMode", "d7/df5/classVMainGraphicsScene.html#a2ec92d814799bce05628b4b6e723af90", null ],
     [ "DimensionsChanged", "d7/df5/classVMainGraphicsScene.html#ab9a1ab70ceb009941a5f243eae552a1f", null ],
     [ "DisableItem", "d7/df5/classVMainGraphicsScene.html#a84fab767edd221394da5be91e6ccbf49", null ],
+    [ "drawForeground", "d7/df5/classVMainGraphicsScene.html#a246abbd7a2c7d27af59e67e087f94c6c", null ],
     [ "EnableArcItemHover", "d7/df5/classVMainGraphicsScene.html#a19a01efc8514aa968692f146ba464006", null ],
     [ "EnableArcItemSelection", "d7/df5/classVMainGraphicsScene.html#a686042c96f27e96bfe6b2159964bc85d", null ],
     [ "EnableDetailItemHover", "d7/df5/classVMainGraphicsScene.html#a3fa955d9dd923cb472d29c88bf01e1ac", null ],
@@ -53,6 +54,7 @@ var classVMainGraphicsScene =
     [ "setCurrentTransform", "d7/df5/classVMainGraphicsScene.html#acc8e321befa4ac3c2bedbfdf1b3537c4", null ],
     [ "setHorScrollBar", "d7/df5/classVMainGraphicsScene.html#aa3d156c5abdf6421c756b984b8d79de6", null ],
     [ "setOriginsVisible", "d7/df5/classVMainGraphicsScene.html#a27fe19acdba3ed498e0397afb2b4f3fb", null ],
+    [ "setShowMeasures", "d7/df5/classVMainGraphicsScene.html#a6ae005e51b9026bb08b31d69bd116ad3", null ],
     [ "setToolsDisabled", "d7/df5/classVMainGraphicsScene.html#aface926b8be1e956284a2b49353ecb62", null ],
     [ "setVerScrollBar", "d7/df5/classVMainGraphicsScene.html#a96f74c0665fbfc7e1dc4be99125e48a3", null ],
     [ "swapTransforms", "d7/df5/classVMainGraphicsScene.html#ace19f7eef404e9b3322a8f4db29c7373", null ],
@@ -81,6 +83,7 @@ var classVMainGraphicsScene =
     [ "horScrollBar", "d7/df5/classVMainGraphicsScene.html#aa717fba8bfca02e608ec1b4277d4a5b6", null ],
     [ "m_currentTransform", "d7/df5/classVMainGraphicsScene.html#ab8d7fc221bd78b78c5722c7a58a31040", null ],
     [ "m_previousTransform", "d7/df5/classVMainGraphicsScene.html#ac961a9d80fe3981d475bf01dc1b838c7", null ],
+    [ "m_showMeasures", "d7/df5/classVMainGraphicsScene.html#aefcaa4ebcdf234ceca055e2a7f83339d", null ],
     [ "origins", "d7/df5/classVMainGraphicsScene.html#a659293dd786e55a8b236cbb8cf18c025", null ],
     [ "scenePos", "d7/df5/classVMainGraphicsScene.html#acb04d59356eda61062edecdbb519fa1a", null ],
     [ "verScrollBar", "d7/df5/classVMainGraphicsScene.html#acd411971db55a29d156486d0675c4cb0", null ]

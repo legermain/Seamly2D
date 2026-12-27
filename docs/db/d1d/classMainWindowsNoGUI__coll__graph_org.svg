@@ -472,56 +472,54 @@
 <!-- Node13 -->
 <g id="node13" class="node">
 <title>Node13</title>
-<g id="a_node13"><a xlink:href="../../d7/df5/classVMainGraphicsScene.html" target="_top" xlink:title="The VMainGraphicsScene class main scene.">
-<polygon fill="white" stroke="#666666" points="597.12,-1448.5 597.12,-1931.5 759.38,-1931.5 759.38,-1448.5 597.12,-1448.5"/>
-<text xml:space="preserve" text-anchor="middle" x="678.25" y="-1918" font-family="Helvetica,sans-Serif" font-size="10.00">VMainGraphicsScene</text>
-<polyline fill="none" stroke="#666666" points="597.12,-1910.75 759.38,-1910.75"/>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1897.25" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; horScrollBar</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1884.5" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; verScrollBar</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1871.75" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; m_previousTransform</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1859" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; m_currentTransform</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1846.25" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; scenePos</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1833.5" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; origins</text>
-<polyline fill="none" stroke="#666666" points="597.12,-1826.25 759.38,-1826.25"/>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1812.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ VMainGraphicsScene()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1800" font-family="Helvetica,sans-Serif" font-size="10.00">+ VMainGraphicsScene()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1787.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ getHorScrollBar()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1774.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ setHorScrollBar()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1761.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ getVerScrollBar()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1749" font-family="Helvetica,sans-Serif" font-size="10.00">+ setVerScrollBar()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1736.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ transform()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1723.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ setCurrentTransform()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1710.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ swapTransforms()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1698" font-family="Helvetica,sans-Serif" font-size="10.00">+ setToolsDisabled()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1685.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ getScenePos()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1672.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ visibleItemsBoundingRect()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1659.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ clear()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1647" font-family="Helvetica,sans-Serif" font-size="10.00">+ initializeOrigins()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1634.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ setOriginsVisible()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1621.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ chosenItem()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1608.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ SelectedItem()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1596" font-family="Helvetica,sans-Serif" font-size="10.00">+ EnableItemMove()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1583.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ enablePiecesMode()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1570.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ ItemsSelection()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1557.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ HighlightItem()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1545" font-family="Helvetica,sans-Serif" font-size="10.00">+ ToggleLabelSelection()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1532.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ TogglePointSelection()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1519.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ ToggleLineSelection()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1506.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ ToggleArcSelection()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1494" font-family="Helvetica,sans-Serif" font-size="10.00">and 16 more...</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1481.25" font-family="Helvetica,sans-Serif" font-size="10.00"># mouseMoveEvent()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1468.5" font-family="Helvetica,sans-Serif" font-size="10.00"># mousePressEvent()</text>
-<text xml:space="preserve" text-anchor="start" x="605.12" y="-1455.75" font-family="Helvetica,sans-Serif" font-size="10.00"># mouseReleaseEvent()</text>
+<g id="a_node13"><a xlink:href="../../d7/df5/classVMainGraphicsScene.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="603.5,-1461.25 603.5,-1918.75 741,-1918.75 741,-1461.25 603.5,-1461.25"/>
+<text xml:space="preserve" text-anchor="middle" x="672.25" y="-1905.25" font-family="Helvetica,sans-Serif" font-size="10.00">VMainGraphicsScene</text>
+<polyline fill="none" stroke="#666666" points="603.5,-1898 741,-1898"/>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1884.5" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; m_showMeasures</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1871.75" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; horScrollBar</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1859" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; verScrollBar</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1846.25" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; m_previousTransform</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1833.5" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; m_currentTransform</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1820.75" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; scenePos</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1808" font-family="Helvetica,sans-Serif" font-size="10.00">&#45; origins</text>
+<polyline fill="none" stroke="#666666" points="603.5,-1800.75 741,-1800.75"/>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1787.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ setShowMeasures()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1774.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ VMainGraphicsScene()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1761.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ VMainGraphicsScene()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1749" font-family="Helvetica,sans-Serif" font-size="10.00">+ getHorScrollBar()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1736.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ setHorScrollBar()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1723.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ getVerScrollBar()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1710.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ setVerScrollBar()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1698" font-family="Helvetica,sans-Serif" font-size="10.00">+ transform()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1685.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ setCurrentTransform()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1672.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ swapTransforms()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1659.75" font-family="Helvetica,sans-Serif" font-size="10.00">and 6 more...</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1647" font-family="Helvetica,sans-Serif" font-size="10.00">+ chosenItem()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1634.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ SelectedItem()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1621.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ EnableItemMove()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1608.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ enablePiecesMode()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1596" font-family="Helvetica,sans-Serif" font-size="10.00">+ ItemsSelection()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1583.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ HighlightItem()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1570.5" font-family="Helvetica,sans-Serif" font-size="10.00">+ ToggleLabelSelection()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1557.75" font-family="Helvetica,sans-Serif" font-size="10.00">+ TogglePointSelection()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1545" font-family="Helvetica,sans-Serif" font-size="10.00">+ ToggleLineSelection()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1532.25" font-family="Helvetica,sans-Serif" font-size="10.00">+ ToggleArcSelection()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1519.5" font-family="Helvetica,sans-Serif" font-size="10.00">and 16 more...</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1506.75" font-family="Helvetica,sans-Serif" font-size="10.00"># drawForeground()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1494" font-family="Helvetica,sans-Serif" font-size="10.00"># mouseMoveEvent()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1481.25" font-family="Helvetica,sans-Serif" font-size="10.00"># mousePressEvent()</text>
+<text xml:space="preserve" text-anchor="start" x="611.5" y="-1468.5" font-family="Helvetica,sans-Serif" font-size="10.00"># mouseReleaseEvent()</text>
 </a>
 </g>
 </g>
 <!-- Node13&#45;&gt;Node5 -->
 <g id="edge13" class="edge">
 <title>Node13&#45;&gt;Node5</title>
-<path fill="none" stroke="#404040" d="M630.63,-1448.01C606.36,-1365.76 570.53,-1276.73 518.25,-1205.75 490.38,-1167.92 462.14,-1180.51 432.25,-1144.25 431.74,-1143.64 431.24,-1143.02 430.74,-1142.4"/>
+<path fill="none" stroke="#404040" d="M631.51,-1460.97C608.35,-1375.23 572.66,-1280.5 518.25,-1205.75 490.59,-1167.76 462.14,-1180.51 432.25,-1144.25 431.74,-1143.64 431.24,-1143.02 430.74,-1142.4"/>
 <polygon fill="none" stroke="#404040" points="430.68,-1142.32 423.86,-1139.99 423.39,-1132.79 430.21,-1135.13 430.68,-1142.32"/>
-<text xml:space="preserve" text-anchor="middle" x="529.41" y="-1178.25" font-family="Helvetica,sans-Serif" font-size="10.00"> &#45;draftScene</text>
-<text xml:space="preserve" text-anchor="middle" x="529.41" y="-1165.5" font-family="Helvetica,sans-Serif" font-size="10.00">&#45;pieceScene</text>
+<text xml:space="preserve" text-anchor="middle" x="529.5" y="-1178.25" font-family="Helvetica,sans-Serif" font-size="10.00"> &#45;draftScene</text>
+<text xml:space="preserve" text-anchor="middle" x="529.5" y="-1165.5" font-family="Helvetica,sans-Serif" font-size="10.00">&#45;pieceScene</text>
 </g>
 <!-- Node14 -->
 <g id="node14" class="node">
@@ -539,8 +537,8 @@
 <!-- Node14&#45;&gt;Node13 -->
 <g id="edge14" class="edge">
 <title>Node14&#45;&gt;Node13</title>
-<path fill="none" stroke="#63b8ff" d="M743.65,-2447.82C735.46,-2353.08 714.94,-2115.56 699.04,-1931.65"/>
-<polygon fill="none" stroke="#63b8ff" points="740.15,-2448 744.5,-2457.66 747.13,-2447.4 740.15,-2448"/>
+<path fill="none" stroke="#63b8ff" d="M743.34,-2447.84C734.23,-2350.9 711.08,-2104.37 693.65,-1918.82"/>
+<polygon fill="none" stroke="#63b8ff" points="739.84,-2448.04 744.26,-2457.67 746.81,-2447.38 739.84,-2448.04"/>
 </g>
 <!-- Node15 -->
 <g id="node15" class="node">

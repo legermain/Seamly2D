@@ -1,9 +1,10 @@
 var NAVTREEINDEX83 =
 {
+"d5/d05/classDOMLSSerializer.html#aaee144f43747102c36ec81b2628c3d13":[3,0,196,14],
+"d5/d05/classDOMLSSerializer.html#abc804fc58e71e48715f0f0eb9348da25":[3,0,196,28],
+"d5/d05/classDOMLSSerializer.html#abc804fc58e71e48715f0f0eb9348da25":[3,0,196,29],
 "d5/d05/classDOMLSSerializer.html#abc804fc58e71e48715f0f0eb9348da25":[3,0,196,30],
 "d5/d05/classDOMLSSerializer.html#abc804fc58e71e48715f0f0eb9348da25":[3,0,196,31],
-"d5/d05/classDOMLSSerializer.html#abc804fc58e71e48715f0f0eb9348da25":[3,0,196,29],
-"d5/d05/classDOMLSSerializer.html#abc804fc58e71e48715f0f0eb9348da25":[3,0,196,28],
 "d5/d05/classDOMLSSerializer.html#ac93b8a3110ef92e4bc34cc229370472e":[3,0,196,44],
 "d5/d05/classDOMLSSerializer.html#ac93b8a3110ef92e4bc34cc229370472e":[3,0,196,45],
 "d5/d05/classDOMLSSerializer.html#ac93b8a3110ef92e4bc34cc229370472e":[3,0,196,46],
@@ -248,6 +249,5 @@ var NAVTREEINDEX83 =
 "d5/d2c/vpatternconverter_8cpp.html#ae06da48fa6a69fde01dc62f63c4b834e":[4,0,0,1,1,1,14,33],
 "d5/d2c/vpatternconverter_8cpp.html#ae1312ac9e8e24bd29838a1e0524075ee":[4,0,0,1,1,1,14,74],
 "d5/d2c/vpatternconverter_8cpp.html#ae2eb2d8aad0c147a55687ffe9b44a6d7":[4,0,0,1,1,1,14,14],
-"d5/d2c/vpatternconverter_8cpp.html#ae6cfe5304469236c7578d4a356f2c78b":[4,0,0,1,1,1,14,8],
-"d5/d2c/vpatternconverter_8cpp.html#ae8474bd922e16d87801026bd745ddd24":[4,0,0,1,1,1,14,105]
+"d5/d2c/vpatternconverter_8cpp.html#ae6cfe5304469236c7578d4a356f2c78b":[4,0,0,1,1,1,14,8]
 };
