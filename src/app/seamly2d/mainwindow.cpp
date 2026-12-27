@@ -6141,6 +6141,14 @@ bool MainWindow::startNewSeamly2D(const QString &fileName) const
 void MainWindow::createActions()
 {
     ui->setupUi(this);
+    // La Germano : bleu ciel autour de l'espace de travail (la feuille reste blanche)
+    setStyleSheet(QStringLiteral(
+        "QMainWindow, QMenuBar, QToolBar, QStatusBar, QDockWidget, QDockWidget > QWidget,"
+        "QToolBox, QToolBox > QScrollArea, QToolBox > QScrollArea > QWidget > QWidget"
+        " { background-color: #cdeafc; }"
+        "QMainWindow::separator { background-color: #9fd0f0; width: 3px; height: 3px; }"
+        "QMenuBar::item:selected { background-color: #9fd0f0; }"));
+
 
     //Files menu
     connect(ui->actionNew, &QAction::triggered, this, &MainWindow::New);
