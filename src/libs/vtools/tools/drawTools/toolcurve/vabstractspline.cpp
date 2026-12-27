@@ -47,6 +47,7 @@
  **
  *************************************************************************/
 
+#include "../vwidgets/vmaingraphicsscene.h"
 #include "vabstractspline.h"
 
 #include <QColor>
@@ -83,6 +84,7 @@ VAbstractSpline::VAbstractSpline(VAbstractPattern *doc, VContainer *data, quint3
     , m_isHovered(false)
     , m_piecesMode(qApp->Settings()->getShowControlPoints())
 {
+    QGraphicsPathItem::setData(LG_MEASURE_KEY, true);
     initDefShape();
     setAcceptHoverEvents(true);
 }

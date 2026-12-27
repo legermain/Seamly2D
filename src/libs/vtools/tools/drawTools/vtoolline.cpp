@@ -100,6 +100,7 @@ VToolLine::VToolLine(VAbstractPattern *doc, VContainer *data, quint32 id, quint3
     , lineColor(lineColor)
     , m_isHovered(false)
 {
+    QGraphicsLineItem::setData(LG_MEASURE_KEY, true);
     this->m_lineType = lineType;
     this->m_lineWeight = lineWeight;
     //Line

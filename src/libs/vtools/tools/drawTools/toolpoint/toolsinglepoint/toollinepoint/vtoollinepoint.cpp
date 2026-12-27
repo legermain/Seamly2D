@@ -49,6 +49,7 @@
  **
  *************************************************************************/
 
+#include "../vwidgets/vmaingraphicsscene.h"
 #include "vtoollinepoint.h"
 
 #include <QColor>
@@ -108,6 +109,7 @@ VToolLinePoint::VToolLinePoint(VAbstractPattern *doc, VContainer *data, const qu
     QPointF point1 = static_cast<QPointF>(*data->GeometricObject<VPointF>(basePointId));
     QPointF point2 = static_cast<QPointF>(*data->GeometricObject<VPointF>(id));
     mainLine = new VScaledLine(QLineF(point1 - point2, QPointF()), this);
+    mainLine->setData(LG_MEASURE_KEY, true);
     mainLine->setDefaultWidth(ToPixel(m_lineWeight.toDouble(), Unit::Mm));
     mainLine->setFlag(QGraphicsItem::ItemStacksBehindParent, true);
 }

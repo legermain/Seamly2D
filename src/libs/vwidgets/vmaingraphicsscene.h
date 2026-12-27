@@ -68,9 +68,21 @@
 /**
  * @brief The VMainGraphicsScene class main scene.
  */
+// La Germano : les objets marqués avec cette clé affichent leur longueur
+constexpr int LG_MEASURE_KEY = 0x4C47;
+
 class VMainGraphicsScene : public QGraphicsScene
 {
     Q_OBJECT
+public:
+    void setShowMeasures(bool show);
+
+protected:
+    void drawForeground(QPainter *painter, const QRectF &rect) override;
+
+private:
+    bool m_showMeasures{true};
+
 public:
     explicit      VMainGraphicsScene(QObject *parent = nullptr);
     explicit      VMainGraphicsScene(const QRectF & sceneRect, QObject * parent = nullptr);

@@ -518,6 +518,21 @@ QPointF MainWindow::draftBlockStartPosition() const
 void MainWindow::initializeScenes()
 {
     draftScene = new VMainGraphicsScene(this);
+
+    // La Germano : bouton pour afficher ou masquer les longueurs
+    QAction *measures = new QAction(QStringLiteral("Mesures"), this);
+    measures->setToolTip(QStringLiteral("Afficher les longueurs des lignes et des courbes"));
+    measures->setCheckable(true);
+    measures->setChecked(QSettings().value(QStringLiteral("lagermano/showMeasures"), true).toBool());
+    draftScene->setShowMeasures(measures->isChecked());
+    connect(measures, &QAction::toggled, this, [this](bool show)
+    {
+        QSettings().setValue(QStringLiteral("lagermano/showMeasures"), show);
+        draftScene->setShowMeasures(show);
+    });
+    ui->view_Menu->addAction(measures);
+    ui->view_ToolBar->addAction(measures);
+    ui->view->setViewportUpdateMode(QGraphicsView::FullViewportUpdate);
     currentScene = draftScene;
     qApp->setCurrentScene(&currentScene);
 

@@ -49,6 +49,11 @@
  **
  *************************************************************************/
 
+#include <QGraphicsLineItem>
+#include <QGraphicsPathItem>
+#include <QPainter>
+#include "../vmisc/vabstractapplication.h"
+#include "../vmisc/def.h"
 #include "vmaingraphicsscene.h"
 
 #include <QBrush>
@@ -466,4 +471,70 @@ void VMainGraphicsScene::ToggleNodePointHover(bool enabled)
 void VMainGraphicsScene::togglePieceHover(bool enabled)
 {
     emit EnableDetailItemHover(enabled);
+}
+
+//---------------------------------------------------------------------------------------------------------------------
+void VMainGraphicsScene::setShowMeasures(bool show)
+{
+    m_showMeasures = show;
+    update();
+}
+
+//---------------------------------------------------------------------------------------------------------------------
+// La Germano : longueur affichée au milieu de chaque ligne et courbe du brouillon
+void VMainGraphicsScene::drawForeground(QPainter *painter, const QRectF &rect)
+{
+    QGraphicsScene::drawForeground(painter, rect);
+    if (!m_showMeasures)
+    {
+        return;
+    }
+
+    const QTransform toDevice = painter->worldTransform();
+    const QString unit = UnitsToStr(qApp->patternUnit(), true);
+
+    painter->save();
+    painter->resetTransform();
+    QFont font = painter->font();
+    font.setPixelSize(12);
+    painter->setFont(font);
+
+    const QList<QGraphicsItem *> all = items();
+    for (QGraphicsItem *item : all)
+    {
+        if (!item->data(LG_MEASURE_KEY).toBool() || !item->isVisible())
+        {
+            continue;
+        }
+
+        QPainterPath path;
+        QPen pen;
+        if (auto *line = dynamic_cast<QGraphicsLineItem *>(item))
+        {
+            path.moveTo(line->line().p1());
+            path.lineTo(line->line().p2());
+            pen = line->pen();
+        }
+        else if (auto *shape = dynamic_cast<QGraphicsPathItem *>(item))
+        {
+            path = shape->path();
+            pen = shape->pen();
+        }
+
+        const qreal length = path.length();
+        if (pen.style() == Qt::NoPen || length <= 0)
+        {
+            continue;
+        }
+
+        const QString text = QString("%1 %2").arg(QLocale().toString(qApp->fromPixel(length), 'f', 1), unit);
+        const QPointF middle = toDevice.map(item->mapToScene(path.pointAtPercent(0.5)));
+        QRectF box = QFontMetricsF(font).boundingRect(text).adjusted(-3, -1, 3, 1);
+        box.moveCenter(middle);
+
+        painter->fillRect(box, QColor(255, 255, 255, 215));
+        painter->setPen(QColor(150, 20, 40));
+        painter->drawText(box, Qt::AlignCenter, text);
+    }
+    painter->restore();
 }
